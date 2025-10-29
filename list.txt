@@ -1,0 +1,40 @@
+! Title: Reddit Full Blocklist
+! Description: Blocks all Reddit content, mirrors, and associated subdomains
+! Version: 2025.10.29
+! Author: morf
+! License: CC0 / Public Domain
+
+||reddit.com^
+||www.reddit.com^
+||old.reddit.com^
+||np.reddit.com^
+||amp.reddit.com^
+||oauth.reddit.com^
+||i.reddit.com^
+||m.reddit.com^
+||gateway.reddit.com^
+||gql.reddit.com^
+||events.reddit.com^
+||meta.reddit.com^
+||new.reddit.com^
+||mod.reddit.com^
+||preview.reddit.com^
+||ssl.reddit.com^
+||blog.reddit.com^
+||ads.reddit.com^
+||ads-api.reddit.com^
+||rereddit.com^
+||redditmail.com^
+||redditstatic.com^
+||redditmedia.com^
+||reditmedia.com^
+||thumbs.redditmedia.com^
+||v.redd.it^
+||out.reddit.com^
+||app.reddit.com^
+||reddit.app.link^
+||redd.it^
+||reddit-uploaded-media.s3.amazonaws.com^
+||reddit.map.fastly.net^
+||reddit.map.fastlylb.net^
+||reddit.map.fastlydns.net^
